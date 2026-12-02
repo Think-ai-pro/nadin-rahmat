@@ -1,0 +1,1390 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Wedding of Nadin &amp; Rahmat — Save the Date</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Playfair Display, Great Vibes, Pacifico & Courier Prime -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Great+Vibes&family=Lora:ital,wght@0,400;0,600;1,400&family=Pacifico&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              DEFAULT: '#283655',
+              dark: '#1D273E',
+              light: '#4D6085',
+              muted: '#8C9BB8',
+            },
+            gold: {
+              DEFAULT: '#C5A059',
+              light: '#DFC183',
+              dark: '#9E7B36',
+            },
+            ice: {
+              wash: '#EBF2F8',
+              soft: '#F4F8FB',
+              alabaster: '#FCFDFE',
+            }
+          },
+          fontFamily: {
+            brush: ['"Pacifico"', '"Caveat"', 'cursive'],
+            script: ['"Great Vibes"', 'cursive'],
+            display: ['"Playfair Display"', 'serif'],
+            typewriter: ['"Courier Prime"', 'monospace'],
+            serif: ['"Lora"', 'serif'],
+          },
+          animation: {
+            'float-slow': 'floatSlow 6s ease-in-out infinite',
+            'spin-slow': 'spin 12s linear infinite',
+            'fade-up': 'fadeUp 0.9s cubic-bezier(0.16, 1, 0.3, 1) forwards',
+          },
+          keyframes: {
+            floatSlow: {
+              '0%, 100%': { transform: 'translateY(0px) rotate(0deg)' },
+              '50%': { transform: 'translateY(-6px) rotate(1.5deg)' },
+            },
+            fadeUp: {
+              '0%': { opacity: '0', transform: 'translateY(22px)' },
+              '100%': { opacity: '1', transform: 'translateY(0)' },
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #E5EDF5;
+      color: #283655;
+      font-family: 'Courier Prime', monospace;
+      overflow-x: hidden;
+    }
+
+    /* Watercolor Paper Background Texture */
+    .watercolor-paper {
+      background-color: #FCFDFE;
+      background-image:
+        radial-gradient(circle at 8% 12%, rgba(213, 228, 242, 0.85) 0%, rgba(235, 242, 248, 0.25) 36%, transparent 62%),
+        radial-gradient(circle at 92% 18%, rgba(213, 228, 242, 0.75) 0%, rgba(235, 242, 248, 0.2) 34%, transparent 60%),
+        radial-gradient(circle at 12% 52%, rgba(206, 224, 240, 0.8) 0%, rgba(235, 242, 248, 0.22) 38%, transparent 65%),
+        radial-gradient(circle at 88% 84%, rgba(213, 228, 242, 0.85) 0%, rgba(235, 242, 248, 0.25) 40%, transparent 68%),
+        radial-gradient(circle at 20% 94%, rgba(213, 228, 242, 0.7) 0%, transparent 55%);
+    }
+
+    /* Scroll Reveal Utility */
+    .reveal-item {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.85s ease-out, transform 0.85s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal-item.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F4F8FB;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #8C9BB8;
+      border-radius: 9999px;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-navy selection:text-white">
+
+  <!-- ===================================================================== -->
+  <!-- REUSABLE SVG BOTANICAL & COUPLE SYMBOLS (IDENTICAL TO VIDEO AESTHETIC) -->
+  <!-- ===================================================================== -->
+  <svg aria-hidden="true" class="hidden">
+    <defs>
+      <!-- Navy Line-Art Anemone / Poppy Flower -->
+      <g id="svg-anemone-flower">
+        <path d="M100 100 C88 65, 55 42, 32 58 C12 72, 25 108, 65 112" fill="none" stroke="#283655" stroke-width="1.6" stroke-linecap="round"/>
+        <path d="M100 100 C78 52, 95 16, 125 22 C152 28, 152 68, 118 92" fill="none" stroke="#283655" stroke-width="1.6" stroke-linecap="round"/>
+        <path d="M100 100 C138 78, 178 92, 174 122 C170 148, 132 146, 108 116" fill="none" stroke="#283655" stroke-width="1.6" stroke-linecap="round"/>
+        <path d="M100 100 C125 135, 115 176, 85 174 C58 172, 56 135, 88 112" fill="none" stroke="#283655" stroke-width="1.6" stroke-linecap="round"/>
+        <path d="M100 100 C65 125, 28 135, 24 108 C20 82, 56 76, 88 94" fill="none" stroke="#283655" stroke-width="1.5" stroke-linecap="round"/>
+        <!-- Delicate Petal Veins -->
+        <path d="M90 92 C72 74, 54 68, 42 70 M86 98 C66 88, 48 88, 36 92" fill="none" stroke="#4D6085" stroke-width="0.9" stroke-linecap="round"/>
+        <path d="M104 88 C102 64, 108 44, 116 32 M110 92 C118 70, 128 54, 138 44" fill="none" stroke="#4D6085" stroke-width="0.9" stroke-linecap="round"/>
+        <path d="M112 104 C135 102, 154 108, 164 114 M110 110 C130 118, 146 126, 156 134" fill="none" stroke="#4D6085" stroke-width="0.9" stroke-linecap="round"/>
+        <path d="M98 114 C96 136, 92 154, 86 164 M104 112 C108 134, 106 152, 102 162" fill="none" stroke="#4D6085" stroke-width="0.9" stroke-linecap="round"/>
+        <!-- Flower Stamen Center -->
+        <circle cx="100" cy="100" r="10" fill="#283655"/>
+        <circle cx="100" cy="100" r="5" fill="#FCFDFE"/>
+        <circle cx="100" cy="100" r="2.5" fill="#283655"/>
+        <g stroke="#283655" stroke-width="1.1" stroke-linecap="round">
+          <line x1="100" y1="84" x2="100" y2="77"/><circle cx="100" cy="75" r="1.4" fill="#283655"/>
+          <line x1="112" y1="88" x2="118" y2="82"/><circle cx="119" cy="80" r="1.4" fill="#283655"/>
+          <line x1="116" y1="100" x2="124" y2="100"/><circle cx="126" cy="100" r="1.4" fill="#283655"/>
+          <line x1="112" y1="112" x2="118" y2="118"/><circle cx="119" cy="120" r="1.4" fill="#283655"/>
+          <line x1="100" y1="116" x2="100" y2="124"/><circle cx="100" cy="126" r="1.4" fill="#283655"/>
+          <line x1="88" y1="112" x2="82" y2="118"/><circle cx="80" cy="120" r="1.4" fill="#283655"/>
+          <line x1="84" y1="100" x2="76" y2="100"/><circle cx="74" cy="100" r="1.4" fill="#283655"/>
+          <line x1="88" y1="88" x2="82" y2="82"/><circle cx="80" cy="80" r="1.4" fill="#283655"/>
+        </g>
+      </g>
+
+      <!-- Navy Botanical Leaf Branch -->
+      <g id="svg-navy-branch">
+        <path d="M25 235 C42 170, 78 95, 128 22" fill="none" stroke="#283655" stroke-width="2" stroke-linecap="round"/>
+        <path d="M40 192 C18 180, 10 158, 22 145 C34 156, 40 175, 40 192 Z" fill="#283655"/>
+        <path d="M45 182 C72 184, 92 172, 95 156 C76 155, 56 166, 45 182 Z" fill="#283655"/>
+        <path d="M58 152 C34 138, 28 112, 42 98 C54 112, 58 132, 58 152 Z" fill="#283655"/>
+        <path d="M64 140 C94 142, 116 128, 120 110 C98 110, 76 122, 64 140 Z" fill="#283655"/>
+        <path d="M80 110 C58 94, 54 68, 68 54 C78 68, 82 88, 80 110 Z" fill="#283655"/>
+        <path d="M86 98 C114 98, 134 84, 138 66 C118 66, 98 78, 86 98 Z" fill="#283655"/>
+        <path d="M104 66 C88 52, 86 32, 98 20 C106 32, 108 48, 104 66 Z" fill="#283655"/>
+        <path d="M128 22 C136 12, 144 14, 142 26 C138 36, 130 34, 128 22 Z" fill="#283655"/>
+      </g>
+
+      <!-- Soft Periwinkle Fern Sprig -->
+      <g id="svg-fern-sprig">
+        <path d="M75 230 C72 165, 76 95, 86 25" fill="none" stroke="#B6C4DC" stroke-width="1.8" stroke-linecap="round"/>
+        <g fill="#B6C4DC" opacity="0.72">
+          <ellipse cx="62" cy="195" rx="15" ry="4.5" transform="rotate(-24 62 195)"/>
+          <ellipse cx="89" cy="190" rx="15" ry="4.5" transform="rotate(24 89 190)"/>
+          <ellipse cx="61" cy="168" rx="16" ry="4.5" transform="rotate(-24 61 168)"/>
+          <ellipse cx="90" cy="163" rx="16" ry="4.5" transform="rotate(24 90 163)"/>
+          <ellipse cx="62" cy="140" rx="16" ry="4.5" transform="rotate(-24 62 140)"/>
+          <ellipse cx="91" cy="135" rx="16" ry="4.5" transform="rotate(24 91 135)"/>
+          <ellipse cx="64" cy="112" rx="15" ry="4.2" transform="rotate(-24 64 112)"/>
+          <ellipse cx="92" cy="107" rx="15" ry="4.2" transform="rotate(24 92 107)"/>
+          <ellipse cx="68" cy="84" rx="13" ry="3.8" transform="rotate(-24 68 84)"/>
+          <ellipse cx="94" cy="79" rx="13" ry="3.8" transform="rotate(24 94 79)"/>
+          <ellipse cx="73" cy="56" rx="10" ry="3.4" transform="rotate(-24 73 56)"/>
+          <ellipse cx="95" cy="52" rx="10" ry="3.4" transform="rotate(24 95 52)"/>
+        </g>
+      </g>
+    </defs>
+  </svg>
+
+  <!-- ===================================================================== -->
+  <!-- OPENING COVER OVERLAY (SAMPUL UNDANGAN)                               -->
+  <!-- ===================================================================== -->
+  <div id="cover-overlay" class="fixed inset-0 z-50 flex items-center justify-center bg-[#E5EDF5]/95 backdrop-blur-sm transition-all duration-700">
+    <div class="relative w-full max-w-[460px] h-[100dvh] sm:h-[92vh] sm:rounded-[2rem] watercolor-paper shadow-2xl overflow-hidden flex flex-col items-center justify-between px-6 py-10 text-center border border-white/80">
+      
+      <!-- Top Botanicals & Gold Curve -->
+      <svg class="pointer-events-none absolute -top-8 left-1/2 -translate-x-1/2 w-44 h-44 opacity-95" viewBox="0 0 200 200">
+        <use href="#svg-anemone-flower" />
+      </svg>
+      <svg class="pointer-events-none absolute -top-4 -left-6 w-32 h-52 rotate-12 opacity-95" viewBox="0 0 150 250">
+        <use href="#svg-navy-branch" />
+      </svg>
+      <svg class="pointer-events-none absolute top-2 left-10 w-24 h-44 rotate-12 opacity-80" viewBox="0 0 150 250">
+        <use href="#svg-fern-sprig" />
+      </svg>
+      <svg class="pointer-events-none absolute top-0 right-0 w-44 h-44" viewBox="0 0 200 200" fill="none">
+        <path d="M120 -10 C115 45, 145 78, 210 72" stroke="#C5A059" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+
+      <!-- Bottom Botanicals & Gold Waves -->
+      <svg class="pointer-events-none absolute -bottom-10 left-1/2 -translate-x-1/2 w-44 h-44 opacity-95" viewBox="0 0 200 200">
+        <use href="#svg-anemone-flower" />
+      </svg>
+      <svg class="pointer-events-none absolute -bottom-6 -right-4 w-36 h-56 -rotate-6 opacity-95" viewBox="0 0 150 250">
+        <use href="#svg-navy-branch" />
+      </svg>
+      <svg class="pointer-events-none absolute bottom-10 left-0 w-44 h-28" viewBox="0 0 200 120" fill="none">
+        <path d="M-10 35 C45 25, 85 75, 150 65" stroke="#C5A059" stroke-width="1.8" stroke-linecap="round"/>
+        <path d="M-10 50 C50 42, 80 88, 140 80" stroke="#DFC183" stroke-width="1.4" stroke-linecap="round"/>
+      </svg>
+
+      <div class="h-14"></div>
+
+      <!-- Center Cover Typography -->
+      <div class="relative z-10 flex flex-col items-center my-auto">
+        <p class="font-typewriter text-xs sm:text-sm tracking-[0.26em] uppercase text-navy font-bold">
+          THE WEDDING OF
+        </p>
+        <h1 class="font-typewriter text-xl sm:text-2xl font-bold text-navy mt-2 tracking-wide" data-couple-short>
+          Nadin &amp; Rahmat
+        </h1>
+
+        <div class="my-5 leading-none select-none">
+          <span class="block font-brush text-5xl sm:text-6xl text-navy drop-shadow-xs">Save</span>
+          <span class="block font-brush text-2xl sm:text-3xl text-navy my-1">the</span>
+          <span class="block font-brush text-5xl sm:text-6xl text-navy drop-shadow-xs">Date</span>
+        </div>
+
+        <p class="font-typewriter text-xs sm:text-sm tracking-[0.14em] text-navy font-bold">
+          Sabtu, 12 Desember 2026
+        </p>
+
+        <!-- Personalized Guest Box (supports ?untuk=Nama+Tamu & ?to=Nama+Tamu) -->
+        <div class="mt-6 bg-white/85 backdrop-blur-sm border border-navy/15 rounded-2xl px-5 py-3 shadow-sm max-w-xs w-full">
+          <p class="text-[11px] uppercase tracking-widest text-navy-light">Kepada Yth. Bapak/Ibu/Saudara/i</p>
+          <p id="guest-name-display" class="font-display font-semibold text-base text-navy mt-1">
+            Tamu Undangan
+          </p>
+        </div>
+
+        <!-- Open Invitation Button -->
+        <button
+          id="open-invitation-btn"
+          type="button"
+          class="mt-6 group inline-flex items-center gap-2.5 bg-navy hover:bg-navy-dark active:scale-95 text-white font-typewriter text-xs sm:text-sm font-bold tracking-wider px-7 py-3.5 rounded-full shadow-lg shadow-navy/25 transition-all duration-300 cursor-pointer"
+        >
+          <svg class="w-4 h-4 text-gold-light transition-transform group-hover:scale-110" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+          </svg>
+          <span>Buka Undangan</span>
+        </button>
+      </div>
+
+      <div class="h-10"></div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- MAIN SCROLLABLE WEDDING INVITATION LANDING PAGE                       -->
+  <!-- ===================================================================== -->
+  <main id="main-invitation" class="min-h-screen flex justify-center py-0 sm:py-6 px-0 sm:px-4 pb-24 sm:pb-24">
+    <div id="hero-section" class="relative w-full max-w-[480px] watercolor-paper sm:rounded-[2rem] shadow-2xl overflow-hidden border border-white">
+
+      <!-- ================================================================= -->
+      <!-- HERO SECTION (Opening Scene Replica)                              -->
+      <!-- ================================================================= -->
+      <section class="relative min-h-[92vh] flex flex-col items-center justify-center px-6 py-20 text-center overflow-hidden">
+        <!-- Corner Ornaments -->
+        <svg class="pointer-events-none absolute -top-8 left-1/2 -translate-x-1/2 w-44 h-44 animate-float-slow" viewBox="0 0 200 200">
+          <use href="#svg-anemone-flower" />
+        </svg>
+        <svg class="pointer-events-none absolute -top-4 -left-6 w-32 h-52 rotate-12" viewBox="0 0 150 250">
+          <use href="#svg-navy-branch" />
+        </svg>
+        <svg class="pointer-events-none absolute top-2 left-10 w-24 h-44 rotate-12 opacity-80" viewBox="0 0 150 250">
+          <use href="#svg-fern-sprig" />
+        </svg>
+        <svg class="pointer-events-none absolute top-0 right-0 w-44 h-44" viewBox="0 0 200 200" fill="none">
+          <path d="M120 -10 C115 45, 145 78, 210 72" stroke="#C5A059" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+
+        <svg class="pointer-events-none absolute -bottom-10 left-1/2 -translate-x-1/2 w-44 h-44" viewBox="0 0 200 200">
+          <use href="#svg-anemone-flower" />
+        </svg>
+        <svg class="pointer-events-none absolute -bottom-6 -right-4 w-36 h-56 -rotate-6" viewBox="0 0 150 250">
+          <use href="#svg-navy-branch" />
+        </svg>
+        <svg class="pointer-events-none absolute bottom-10 left-0 w-44 h-28" viewBox="0 0 200 120" fill="none">
+          <path d="M-10 35 C45 25, 85 75, 150 65" stroke="#C5A059" stroke-width="1.8" stroke-linecap="round"/>
+          <path d="M-10 50 C50 42, 80 88, 140 80" stroke="#DFC183" stroke-width="1.4" stroke-linecap="round"/>
+        </svg>
+
+        <div class="relative z-10">
+          <p class="font-typewriter text-xs sm:text-sm tracking-[0.28em] uppercase text-navy font-bold">
+            THE WEDDING OF
+          </p>
+          <h2 class="font-typewriter text-xl sm:text-2xl font-bold text-navy mt-2" data-couple-short>
+            Nadin &amp; Rahmat
+          </h2>
+
+          <div class="my-6 leading-none">
+            <span class="block font-brush text-6xl text-navy">Save</span>
+            <span class="block font-brush text-3xl text-navy my-1">the</span>
+            <span class="block font-brush text-6xl text-navy">Date</span>
+          </div>
+
+          <p class="font-typewriter text-sm tracking-[0.14em] text-navy font-bold">
+            Sabtu, 12 Desember 2026
+          </p>
+        </div>
+      </section>
+
+      <!-- ================================================================= -->
+      <!-- SECTION 1: QS. AR RUM : 21 (Scene 2 Replica)                      -->
+      <!-- ================================================================= -->
+      <section class="relative py-20 px-7 text-center overflow-hidden border-t border-navy/5">
+        <!-- Floral Frame -->
+        <svg class="pointer-events-none absolute -top-10 left-4 w-36 h-36 opacity-90" viewBox="0 0 200 200">
+          <use href="#svg-anemone-flower" />
+        </svg>
+        <svg class="pointer-events-none absolute -top-6 right-12 w-24 h-24 opacity-80" viewBox="0 0 200 200">
+          <use href="#svg-anemone-flower" />
+        </svg>
+        <svg class="pointer-events-none absolute top-14 -right-6 w-28 h-48 -rotate-12 opacity-90" viewBox="0 0 150 250">
+          <use href="#svg-navy-branch" />
+        </svg>
+        <svg class="pointer-events-none absolute bottom-10 -left-6 w-28 h-48 rotate-12 opacity-90" viewBox="0 0 150 250">
+          <use href="#svg-navy-branch" />
+        </svg>
+        <svg class="pointer-events-none absolute -bottom-10 left-16 w-40 h-40 opacity-90" viewBox="0 0 200 200">
+          <use href="#svg-anemone-flower" />
+        </svg>
+        <svg class="pointer-events-none absolute bottom-6 right-0 w-36 h-44" viewBox="0 0 150 180" fill="none">
+          <path d="M160 15 C110 20, 125 95, 75 130 C45 150, 20 165, -10 175" stroke="#C5A059" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+
+        <div class="relative z-10 max-w-sm mx-auto reveal-item">
+          <h3 class="font-typewriter text-lg sm:text-xl font-bold text-navy tracking-wider mb-5">
+            Qs. Ar Rum : 21
+          </h3>
+          <div class="h-[1px] w-16 bg-gold mx-auto mb-5"></div>
+          <blockquote class="font-typewriter text-xs sm:text-[13px] leading-[1.85] text-navy/95">
+            &ldquo;Dan di antara tanda-tanda kekuasaan-Nya ialah Dia yang menciptakan untukmu pasangan-pasangan dari jenismu sendiri supaya kamu cenderung dan merasa tenteram kepadanya. dan dijadikan-Nya di antaramu rasa kasih dan sayang. Sesungguhnya pada yang demikian itu benar-benar terdapat tanda-tanda (kebesaran Allah) bagi kaum yang berfikir.&rdquo;
+          </blockquote>
+        </div>
+      </section>
+
+      <!-- ================================================================= -->
+      <!-- SECTION 2: BRIDE & GROOM PROFILES (Scene 3 Replica)               -->
+      <!-- ================================================================= -->
+      <section id="mempelai-section" class="relative py-20 px-6 text-center overflow-hidden border-t border-navy/5">
+        <!-- Surrounding Botanicals -->
+        <svg class="pointer-events-none absolute -top-10 left-6 w-36 h-36 opacity-90" viewBox="0 0 200 200">
+          <use href="#svg-anemone-flower" />
+        </svg>
+        <svg class="pointer-events-none absolute top-16 -left-6 w-28 h-48 rotate-12 opacity-90" viewBox="0 0 150 250">
+          <use href="#svg-navy-branch" />
+        </svg>
+        <svg class="pointer-events-none absolute top-24 -right-6 w-28 h-48 -rotate-12 opacity-90" viewBox="0 0 150 250">
+          <use href="#svg-navy-branch" />
+        </svg>
+        <svg class="pointer-events-none absolute -bottom-12 right-12 w-36 h-36 opacity-90" viewBox="0 0 200 200">
+          <use href="#svg-anemone-flower" />
+        </svg>
+
+        <div class="relative z-10 max-w-sm mx-auto reveal-item">
+          <p class="font-typewriter text-xs sm:text-sm font-bold text-navy mb-3">
+            Assalamu&rsquo;alaikum Warahmatullahi Wabarakatuh
+          </p>
+          <p class="font-typewriter text-xs leading-relaxed text-navy/90 mb-9 px-2">
+            Maha suci Allah yang telah menciptakan makhluk-Nya berpasang-pasangan, semoga ridho-Mu tercurah mengiringi pernikahan putra putri kami:
+          </p>
+
+          <!-- Bride -->
+          <div class="mb-6">
+            <h2 class="font-brush text-3xl sm:text-[34px] text-navy tracking-wide leading-snug">
+              Nadin Septi Ramadani
+            </h2>
+            <p class="font-typewriter text-[11px] sm:text-xs text-navy/90 mt-2 leading-relaxed">
+              Putri dari Bapak Amiruddin Jum &amp; Ibu Asmuyani
+            </p>
+          </div>
+
+          <!-- Connector -->
+          <div class="my-5 flex items-center justify-center gap-3">
+            <span class="h-[1px] w-10 bg-gold/60"></span>
+            <span class="font-typewriter text-xs font-bold text-navy">Dengan</span>
+            <span class="h-[1px] w-10 bg-gold/60"></span>
+          </div>
+
+          <!-- Groom -->
+          <div class="mt-6">
+            <h2 class="font-brush text-3xl sm:text-[34px] text-navy tracking-wide leading-snug">
+              Rahmat Ginting
+            </h2>
+            <p class="font-typewriter text-[11px] sm:text-xs text-navy/90 mt-2 leading-relaxed">
+              Putra dari Bapak Sabarudin &amp; Almh. Ibu Diana Br. Sembiring
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================= -->
+      <!-- SECTION 3: SAVE THE DATE, AKAD & RESEPSI, VENUE (Scene 4 Replica) -->
+      <!-- ================================================================= -->
+      <section id="acara-section" class="relative py-20 px-6 text-center overflow-hidden border-t border-navy/5">
+        <!-- Corner Botanicals -->
+        <svg class="pointer-events-none absolute -top-10 left-4 w-36 h-36 opacity-90" viewBox="0 0 200 200">
+          <use href="#svg-anemone-flower" />
+        </svg>
+        <svg class="pointer-events-none absolute -top-4 -right-6 w-28 h-48 -rotate-12 opacity-90" viewBox="0 0 150 250">
+          <use href="#svg-navy-branch" />
+        </svg>
+        <svg class="pointer-events-none absolute -bottom-10 left-12 w-36 h-36 opacity-90" viewBox="0 0 200 200">
+          <use href="#svg-anemone-flower" />
+        </svg>
+
+        <div class="relative z-10 max-w-sm mx-auto reveal-item">
+          <p class="font-typewriter text-sm sm:text-base tracking-[0.26em] uppercase text-navy font-bold">
+            SAVE THE DATE
+          </p>
+          <p class="font-typewriter text-sm text-navy font-bold mt-2">
+            Sabtu
+          </p>
+
+          <!-- Gold Floral Wreath with "12" -->
+          <div class="relative w-28 h-28 mx-auto my-3 flex items-center justify-center">
+            <svg class="w-full h-full animate-spin-slow" viewBox="0 0 120 120" fill="none">
+              <circle cx="60" cy="60" r="46" stroke="#C5A059" stroke-width="1.3" stroke-dasharray="3 2"/>
+              <circle cx="60" cy="60" r="41" stroke="#DFC183" stroke-width="1"/>
+              <g fill="#C5A059">
+                <circle cx="60" cy="14" r="3"/><circle cx="83" cy="20" r="2.5"/><circle cx="100" cy="37" r="3"/>
+                <circle cx="106" cy="60" r="2.5"/><circle cx="100" cy="83" r="3"/><circle cx="83" cy="100" r="2.5"/>
+                <circle cx="60" cy="106" r="3"/><circle cx="37" cy="100" r="2.5"/><circle cx="20" cy="83" r="3"/>
+                <circle cx="14" cy="60" r="2.5"/><circle cx="20" cy="37" r="3"/><circle cx="37" cy="20" r="2.5"/>
+              </g>
+            </svg>
+            <span class="absolute font-serif text-3xl font-semibold text-navy">12</span>
+          </div>
+
+          <p class="font-typewriter text-sm sm:text-base font-bold text-navy">
+            Desember 2026
+          </p>
+
+          <!-- Two-Column Akad & Resepsi Split by Gold Line -->
+          <div class="mt-7 grid grid-cols-2 items-center relative">
+            <!-- Vertical Gold Divider -->
+            <div class="absolute left-1/2 top-1 bottom-1 w-[1.5px] bg-gold -translate-x-1/2"></div>
+
+            <!-- Akad Column -->
+            <div class="px-2">
+              <h3 class="font-brush text-2xl sm:text-3xl text-navy mb-2">Akad</h3>
+              <div class="flex items-center justify-center gap-1 my-1.5">
+                <span class="h-[1px] w-6 bg-gold/70"></span>
+                <span class="w-1.5 h-1.5 rounded-full bg-gold"></span>
+                <span class="h-[1px] w-6 bg-gold/70"></span>
+              </div>
+              <p class="font-typewriter text-[11px] sm:text-xs font-bold text-navy mt-2">
+                09:00 WIB s/d Selesai
+              </p>
+            </div>
+
+            <!-- Resepsi Column -->
+            <div class="px-2">
+              <h3 class="font-brush text-2xl sm:text-3xl text-navy mb-2">Resepsi</h3>
+              <div class="flex items-center justify-center gap-1 my-1.5">
+                <span class="h-[1px] w-6 bg-gold/70"></span>
+                <span class="w-1.5 h-1.5 rounded-full bg-gold"></span>
+                <span class="h-[1px] w-6 bg-gold/70"></span>
+              </div>
+              <p class="font-typewriter text-[11px] sm:text-xs font-bold text-navy mt-2">
+                09:00 WIB s/d Selesai
+              </p>
+            </div>
+          </div>
+
+          <!-- Venue Address -->
+          <div class="mt-7 bg-white/75 backdrop-blur-xs border border-navy/10 rounded-2xl p-4 shadow-xs">
+            <p class="font-typewriter text-xs sm:text-[13px] font-bold text-navy leading-relaxed">
+              Jl. Perintis Kemerdekaan Gg. H. Hasbullah No. 57, Kebun Lada Binjai.
+            </p>
+
+            <!-- Action Buttons: Google Maps & Add to Calendar -->
+            <div class="mt-4 flex flex-wrap items-center justify-center gap-2.5">
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Jl.+Perintis+Kemerdekaan+Gg.+H.+Hasbullah+No.+57,+Kebun+Lada,+Binjai"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-1.5 bg-navy hover:bg-navy-dark text-white text-[11px] font-typewriter font-bold px-4 py-2.5 rounded-full shadow transition-all"
+              >
+                <svg class="w-3.5 h-3.5 text-gold-light" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                </svg>
+                <span>Buka Google Maps</span>
+              </a>
+
+              <button
+                id="add-calendar-btn"
+                type="button"
+                class="inline-flex items-center gap-1.5 bg-white hover:bg-ice-soft text-navy border border-navy/20 text-[11px] font-typewriter font-bold px-4 py-2.5 rounded-full shadow-xs transition-all cursor-pointer"
+              >
+                <svg class="w-3.5 h-3.5 text-gold-dark" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                </svg>
+                <span>Simpan Kalender</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Live Countdown Timer to 12 Dec 2026 09:00 WIB -->
+          <div class="mt-7">
+            <p class="text-[11px] uppercase tracking-[0.2em] text-navy-light font-bold mb-3">
+              Menghitung Hari Bahagia
+            </p>
+            <div class="grid grid-cols-4 gap-2 max-w-xs mx-auto">
+              <div class="bg-white/85 border border-navy/10 rounded-2xl py-3 px-1 shadow-sm">
+                <span id="cd-days" class="block font-typewriter text-xl sm:text-2xl font-bold text-navy">00</span>
+                <span class="text-[10px] uppercase tracking-wider text-navy-light">Hari</span>
+              </div>
+              <div class="bg-white/85 border border-navy/10 rounded-2xl py-3 px-1 shadow-sm">
+                <span id="cd-hours" class="block font-typewriter text-xl sm:text-2xl font-bold text-navy">00</span>
+                <span class="text-[10px] uppercase tracking-wider text-navy-light">Jam</span>
+              </div>
+              <div class="bg-white/85 border border-navy/10 rounded-2xl py-3 px-1 shadow-sm">
+                <span id="cd-minutes" class="block font-typewriter text-xl sm:text-2xl font-bold text-navy">00</span>
+                <span class="text-[10px] uppercase tracking-wider text-navy-light">Menit</span>
+              </div>
+              <div class="bg-white/85 border border-navy/10 rounded-2xl py-3 px-1 shadow-sm">
+                <span id="cd-seconds" class="block font-typewriter text-xl sm:text-2xl font-bold text-navy">00</span>
+                <span class="text-[10px] uppercase tracking-wider text-navy-light">Detik</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================= -->
+      <!-- SECTION 4: WEDDING GIFT / AMPLOP DIGITAL (SEABANK)                -->
+      <!-- ================================================================= -->
+      <section id="gift-section" class="relative py-20 px-6 text-center overflow-hidden border-t border-navy/5">
+        <!-- Decorative Corner Botanicals -->
+        <svg class="pointer-events-none absolute -top-10 right-6 w-32 h-32 opacity-85" viewBox="0 0 200 200">
+          <use href="#svg-anemone-flower" />
+        </svg>
+        <svg class="pointer-events-none absolute -top-6 -left-6 w-28 h-44 -rotate-12 opacity-85" viewBox="0 0 150 250">
+          <use href="#svg-navy-branch" />
+        </svg>
+        <svg class="pointer-events-none absolute -bottom-10 left-8 w-32 h-32 opacity-80" viewBox="0 0 200 200">
+          <use href="#svg-anemone-flower" />
+        </svg>
+
+        <div class="relative z-10 max-w-sm mx-auto reveal-item">
+          <p class="font-typewriter text-[11px] uppercase tracking-[0.25em] text-gold-dark font-bold mb-1">
+            Tanda Kasih
+          </p>
+          <h2 class="font-display text-2xl sm:text-3xl font-bold text-navy mb-2">
+            Wedding Gift
+          </h2>
+          <div class="h-[1.5px] w-20 bg-gradient-to-r from-transparent via-gold to-transparent mx-auto mb-4"></div>
+
+          <p class="font-typewriter text-xs sm:text-[13px] leading-relaxed text-navy/90 mb-7 px-1">
+            Doa restu Anda merupakan karunia yang sangat berarti bagi kami. Namun jika memberi adalah ungkapan tanda kasih, Anda dapat memberi kado secara cashless melalui rekening berikut:
+          </p>
+
+          <!-- Elegant ATM / Digital Bank Card (SeaBank) -->
+          <div class="relative rounded-3xl p-6 text-left overflow-hidden shadow-xl border border-gold/50 bg-gradient-to-br from-[#1D273E] via-[#283655] to-[#34466D] text-white">
+            <!-- Subtle decorative gold & watermark circles -->
+            <div class="pointer-events-none absolute -right-10 -top-10 w-36 h-36 rounded-full border border-gold/25"></div>
+            <div class="pointer-events-none absolute -right-4 -bottom-12 w-32 h-32 rounded-full bg-gold/10"></div>
+
+            <!-- Top Row: EMV Chip Icon & SeaBank Badge -->
+            <div class="flex items-center justify-between mb-6">
+              <!-- Metallic Gold EMV Chip SVG -->
+              <svg class="w-10 h-8" viewBox="0 0 48 36" fill="none">
+                <rect x="1" y="1" width="46" height="34" rx="6" fill="url(#gold-chip-grad)" stroke="#F3E2B3" stroke-width="1"/>
+                <path d="M1 12H15M33 12H47M1 24H15M33 24H47M15 1V35M33 1V35M15 18H33" stroke="#8A6928" stroke-width="1.2"/>
+                <defs>
+                  <linearGradient id="gold-chip-grad" x1="0" y1="0" x2="48" y2="36" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#DFC183"/>
+                    <stop offset="0.5" stop-color="#F6E6BA"/>
+                    <stop offset="1" stop-color="#B99142"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+
+              <!-- SeaBank Brand Pill -->
+              <div class="inline-flex items-center gap-1.5 bg-white/15 backdrop-blur-xs border border-white/20 px-3.5 py-1.5 rounded-full">
+                <span class="w-2.5 h-2.5 rounded-full bg-[#FF6B00] inline-block"></span>
+                <span class="font-display font-bold text-sm tracking-wide text-white">SeaBank</span>
+              </div>
+            </div>
+
+            <!-- Middle Row: Account Number -->
+            <div class="mb-4">
+              <p class="text-[10px] uppercase tracking-[0.2em] text-gold-light/85 mb-1">
+                Nomor Rekening
+              </p>
+              <p id="bank-account-number" class="font-typewriter text-xl sm:text-2xl font-bold tracking-[0.14em] text-white select-all">
+                901546741452
+              </p>
+            </div>
+
+            <!-- Bottom Row: Account Holder Name & Copy Button -->
+            <div class="flex items-end justify-between gap-3 pt-2 border-t border-white/15">
+              <div>
+                <p class="text-[10px] uppercase tracking-[0.18em] text-white/70">
+                  Atas Nama
+                </p>
+                <p class="font-display font-semibold text-sm sm:text-base text-gold-light mt-0.5">
+                  Nadin Septi Ramadani
+                </p>
+              </div>
+
+              <button
+                id="copy-rekening-btn"
+                type="button"
+                data-rekening="901546741452"
+                class="shrink-0 inline-flex items-center gap-1.5 bg-gold hover:bg-gold-light text-navy-dark font-typewriter font-bold text-xs px-3.5 py-2 rounded-xl shadow transition-all active:scale-95 cursor-pointer"
+              >
+                <svg id="copy-rek-icon" class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                </svg>
+                <span id="copy-rek-label">Salin Rekening</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Instant Copy Confirmation Pill -->
+          <div id="rek-copied-alert" class="mt-3 inline-flex items-center gap-1.5 bg-emerald-50 border border-emerald-200 text-emerald-800 text-[11px] font-typewriter font-bold px-3.5 py-1.5 rounded-full opacity-0 transition-opacity duration-300">
+            <svg class="w-3.5 h-3.5 text-emerald-600" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+            </svg>
+            <span>Nomor rekening SeaBank berhasil disalin!</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================= -->
+      <!-- SECTION 5: CLOSING PRAYER, COUPLE ILLUSTRATION & RSVP WISHES      -->
+      <!-- ================================================================= -->
+      <section id="doa-section" class="relative py-20 px-6 text-center overflow-hidden border-t border-navy/5">
+        <!-- Surrounding Botanicals -->
+        <svg class="pointer-events-none absolute -top-10 left-8 w-36 h-36 opacity-90" viewBox="0 0 200 200">
+          <use href="#svg-anemone-flower" />
+        </svg>
+        <svg class="pointer-events-none absolute -bottom-10 right-8 w-36 h-36 opacity-90" viewBox="0 0 200 200">
+          <use href="#svg-anemone-flower" />
+        </svg>
+        <svg class="pointer-events-none absolute -bottom-6 -right-4 w-32 h-52 -rotate-6 opacity-90" viewBox="0 0 150 250">
+          <use href="#svg-navy-branch" />
+        </svg>
+
+        <div class="relative z-10 max-w-sm mx-auto reveal-item">
+          <!-- Cute Muslim Bridal Couple Vector Illustration (Scene 5 Replica) -->
+          <div class="w-36 h-40 mx-auto mb-4 animate-float-slow">
+            <svg viewBox="0 0 180 200" class="w-full h-full drop-shadow-xs">
+              <!-- Ground Shadow -->
+              <ellipse cx="90" cy="186" rx="54" ry="7" fill="#DCE5F0"/>
+
+              <!-- Groom (Left, Pastel Pink Suit & Grey Trousers) -->
+              <g>
+                <!-- Trousers & Shoes -->
+                <rect x="52" y="132" width="12" height="48" rx="4" fill="#B8BDC7"/>
+                <rect x="67" y="132" width="12" height="48" rx="4" fill="#AEB4BE"/>
+                <path d="M48 180 C48 176, 64 176, 64 182 L48 182 Z" fill="#4A4E58"/>
+                <path d="M67 180 C67 176, 83 176, 83 182 L67 182 Z" fill="#4A4E58"/>
+                <!-- Jacket -->
+                <path d="M47 78 C47 70, 84 70, 84 78 L87 136 L44 136 Z" fill="#F2B8C6"/>
+                <path d="M65 74 L65 136" stroke="#E09BAE" stroke-width="1.2"/>
+                <!-- White Shirt & Bowtie -->
+                <polygon points="59,74 71,74 65,92" fill="#FFFFFF"/>
+                <polygon points="61,76 69,76 65,80" fill="#283655"/>
+                <!-- Arms -->
+                <path d="M46 80 L38 122 L46 124 L52 88" fill="#F2B8C6"/>
+                <path d="M84 80 L94 114 L87 118 L79 88" fill="#F2B8C6"/>
+                <!-- Head & Hair -->
+                <circle cx="65" cy="54" r="16" fill="#F7D3BA"/>
+                <path d="M49 52 C49 36, 81 36, 81 52 C78 44, 54 44, 49 52 Z" fill="#3B302A"/>
+                <!-- Eyes & Smile -->
+                <circle cx="60" cy="54" r="1.5" fill="#283655"/>
+                <circle cx="70" cy="54" r="1.5" fill="#283655"/>
+                <path d="M62 60 Q65 63 68 60" fill="none" stroke="#B86B5E" stroke-width="1.4" stroke-linecap="round"/>
+              </g>
+
+              <!-- Bride (Right, Pastel Pink Hijab & Gown with Bouquet) -->
+              <g>
+                <!-- Gown -->
+                <path d="M98 84 L128 84 L138 182 L88 182 Z" fill="#F5C2CE"/>
+                <path d="M96 130 L130 130 L138 182 L88 182 Z" fill="#EEAEBE" opacity="0.55"/>
+                <!-- Hijab Veil -->
+                <path d="M95 56 C95 36, 131 36, 131 56 L136 106 C122 114, 104 114, 90 106 Z" fill="#E89EB2"/>
+                <!-- Face -->
+                <circle cx="113" cy="58" r="14" fill="#F7D3BA"/>
+                <!-- Eyes, Blush & Smile -->
+                <circle cx="108" cy="58" r="1.4" fill="#283655"/>
+                <circle cx="118" cy="58" r="1.4" fill="#283655"/>
+                <circle cx="105" cy="62" r="2.2" fill="#F29CA8" opacity="0.6"/>
+                <circle cx="121" cy="62" r="2.2" fill="#F29CA8" opacity="0.6"/>
+                <path d="M110 64 Q113 67 116 64" fill="none" stroke="#B86B5E" stroke-width="1.4" stroke-linecap="round"/>
+                <!-- Flower Bouquet -->
+                <polygon points="103,108 123,108 117,126 109,126" fill="#C9A87C"/>
+                <circle cx="108" cy="105" r="4.5" fill="#FFFFFF"/>
+                <circle cx="114" cy="103" r="5" fill="#F78DA7"/>
+                <circle cx="119" cy="106" r="4.5" fill="#DFC183"/>
+              </g>
+            </svg>
+          </div>
+
+          <p class="font-typewriter text-xs sm:text-[13px] leading-[1.85] text-navy/95 mb-5">
+            Merupakan suatu keberkahan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir memberikan doa restu kepada putra-putri kami.
+          </p>
+
+          <p class="font-typewriter text-xs sm:text-sm font-bold text-navy mb-10">
+            Wassalamualaikum Warahmatullahi Wabarakatuh
+          </p>
+
+          <!-- Interactive Guestbook & RSVP Form -->
+          <div class="bg-white/85 backdrop-blur-sm border border-navy/15 rounded-3xl p-5 sm:p-6 shadow-md text-left">
+            <h3 class="font-display text-lg font-bold text-navy text-center mb-1">
+              Ucapan &amp; Doa Restu
+            </h3>
+            <p class="text-[11px] text-navy-light text-center mb-5">
+              Kirimkan doa terbaik &amp; konfirmasi kehadiran Anda
+            </p>
+
+            <form id="rsvp-form" class="space-y-3.5">
+              <div>
+                <label for="sender-name" class="block text-[11px] font-bold uppercase tracking-wider text-navy mb-1">
+                  Nama Anda
+                </label>
+                <input
+                  id="sender-name"
+                  type="text"
+                  required
+                  placeholder="Contoh: Paguyuban kelas 2 D"
+                  class="w-full rounded-xl border border-navy/20 bg-ice-alabaster px-3.5 py-2.5 text-xs font-typewriter text-navy focus:outline-none focus:border-navy"
+                />
+              </div>
+
+              <div>
+                <label for="attendance-status" class="block text-[11px] font-bold uppercase tracking-wider text-navy mb-1">
+                  Konfirmasi Kehadiran
+                </label>
+                <select
+                  id="attendance-status"
+                  class="w-full rounded-xl border border-navy/20 bg-ice-alabaster px-3.5 py-2.5 text-xs font-typewriter text-navy focus:outline-none focus:border-navy"
+                >
+                  <option value="Hadir">Hadir</option>
+                  <option value="Tidak Hadir">Tidak Hadir</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="wish-message" class="block text-[11px] font-bold uppercase tracking-wider text-navy mb-1">
+                  Ucapan &amp; Doa
+                </label>
+                <textarea
+                  id="wish-message"
+                  rows="3"
+                  required
+                  placeholder="Tuliskan ucapan selamat & doa untuk Nadin & Rahmat..."
+                  class="w-full rounded-xl border border-navy/20 bg-ice-alabaster px-3.5 py-2.5 text-xs font-typewriter text-navy focus:outline-none focus:border-navy resize-none"
+                ></textarea>
+              </div>
+
+              <button
+                type="submit"
+                class="w-full bg-navy hover:bg-navy-dark active:scale-[0.99] text-white font-typewriter text-xs font-bold tracking-wider py-3 rounded-xl shadow transition-all cursor-pointer"
+              >
+                Kirim Ucapan &amp; Konfirmasi
+              </button>
+            </form>
+
+            <!-- Wishes Feed -->
+            <div class="mt-6 pt-5 border-t border-navy/10">
+              <div class="flex items-center justify-between mb-3">
+                <span class="text-[11px] font-bold uppercase tracking-wider text-navy">
+                  Doa Tamu (<span id="wishes-count">3</span>)
+                </span>
+              </div>
+              <div id="wishes-list" class="space-y-3 max-h-64 overflow-y-auto pr-1">
+                <!-- Populated by JS -->
+              </div>
+            </div>
+          </div>
+
+          <!-- Inline Custom Guest URL Generator Card (Ringvitation Style) -->
+          <div class="mt-8 bg-white/85 backdrop-blur-sm border border-navy/15 rounded-3xl p-5 shadow-sm text-left">
+            <div class="flex items-center justify-between mb-2">
+              <h4 class="font-display font-bold text-sm text-navy">Bagikan Undangan Khusus Tamu</h4>
+              <span class="text-[10px] font-typewriter bg-ice-wash text-navy px-2.5 py-0.5 rounded-full font-bold">?untuk=</span>
+            </div>
+            <p class="font-typewriter text-[11px] text-navy-light leading-relaxed mb-3">
+              Ketik nama tamu atau grup (contoh: <span class="italic">Paguyuban kelas 2 D</span>) untuk membuat link personal otomatis.
+            </p>
+            <div class="space-y-2.5">
+              <input
+                id="inline-guest-input"
+                type="text"
+                placeholder="Ketik nama tamu undangan..."
+                class="w-full rounded-xl border border-navy/20 bg-ice-alabaster px-3.5 py-2 text-xs font-typewriter text-navy focus:outline-none focus:border-navy"
+              />
+              <div class="flex items-center gap-2">
+                <input
+                  id="inline-url-output"
+                  type="text"
+                  readonly
+                  class="w-full rounded-xl border border-navy/15 bg-ice-soft px-3 py-2 text-[11px] font-typewriter text-navy select-all"
+                />
+                <button
+                  id="inline-copy-url-btn"
+                  type="button"
+                  class="shrink-0 bg-navy hover:bg-navy-dark text-white text-xs font-typewriter font-bold px-3.5 py-2 rounded-xl cursor-pointer transition-all"
+                >
+                  Salin Link
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Footer -->
+          <div class="mt-10 pt-6 border-t border-navy/10 text-center">
+            <p class="font-typewriter text-xs text-navy-light">
+              Kami yang berbahagia,
+            </p>
+            <p class="font-script text-4xl text-navy mt-1" data-couple-short>
+              Nadin &amp; Rahmat
+            </p>
+
+            <button
+              id="open-share-modal-btn"
+              type="button"
+              class="mt-5 inline-flex items-center gap-2 bg-white/90 hover:bg-white text-navy border border-navy/20 text-[11px] font-typewriter font-bold px-4 py-2 rounded-full shadow-sm transition-all cursor-pointer"
+            >
+              <svg class="w-3.5 h-3.5 text-gold-dark" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z" />
+              </svg>
+              <span>Pengaturan URL Pengantin</span>
+            </button>
+
+            <!-- Designer & Creator Credit (Digicrati) -->
+            <div class="mt-8 pt-5 border-t border-navy/10 flex flex-col items-center justify-center">
+              <p class="font-typewriter text-[10px] uppercase tracking-[0.22em] text-navy-light mb-2">
+                Designed &amp; Created by
+              </p>
+              <a
+                href="https://digicrati.github.io/digicrati/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="group inline-flex items-center gap-2 bg-white/85 hover:bg-navy text-navy hover:text-white border border-navy/20 px-4 py-2 rounded-full shadow-xs transition-all duration-300"
+              >
+                <svg class="w-3.5 h-3.5 text-gold-dark group-hover:text-gold-light transition-colors" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09z" />
+                </svg>
+                <span class="font-display font-bold text-xs tracking-wider">Digicrati</span>
+                <svg class="w-3 h-3 opacity-60 group-hover:opacity-100 group-hover:translate-x-0.5 transition-all" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- FLOATING BOTTOM QUICK-NAVIGATION BAR (RINGVITATION UX STYLE)          -->
+  <!-- ===================================================================== -->
+  <nav aria-label="Navigasi Cepat Undangan" class="fixed bottom-4 left-1/2 -translate-x-1/2 z-40 w-[92%] max-w-[420px] bg-white/90 backdrop-blur-md border border-navy/15 rounded-full shadow-xl px-2 py-1.5 flex items-center justify-around">
+    <a href="#hero-section" class="flex flex-col items-center justify-center px-2.5 py-1 text-navy hover:text-gold-dark transition-colors">
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
+      </svg>
+      <span class="text-[9px] font-typewriter font-bold mt-0.5">Sampul</span>
+    </a>
+    <a href="#mempelai-section" class="flex flex-col items-center justify-center px-2.5 py-1 text-navy hover:text-gold-dark transition-colors">
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+      </svg>
+      <span class="text-[9px] font-typewriter font-bold mt-0.5">Mempelai</span>
+    </a>
+    <a href="#acara-section" class="flex flex-col items-center justify-center px-2.5 py-1 text-navy hover:text-gold-dark transition-colors">
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+      </svg>
+      <span class="text-[9px] font-typewriter font-bold mt-0.5">Acara</span>
+    </a>
+    <a href="#gift-section" class="flex flex-col items-center justify-center px-2.5 py-1 text-navy hover:text-gold-dark transition-colors">
+      <svg class="w-4 h-4 text-gold-dark" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v13m0-13V6a2 2 0 112 2h-2zm0 0V5.5A2.5 2.5 0 109.5 8H12zm-7 4h14M5 12a2 2 0 110-4h14a2 2 0 110 4M5 12v7a2 2 0 002 2h10a2 2 0 002-2v-7" />
+      </svg>
+      <span class="text-[9px] font-typewriter font-bold mt-0.5">Gift</span>
+    </a>
+    <a href="#doa-section" class="flex flex-col items-center justify-center px-2.5 py-1 text-navy hover:text-gold-dark transition-colors">
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z" />
+      </svg>
+      <span class="text-[9px] font-typewriter font-bold mt-0.5">Ucapan</span>
+    </a>
+  </nav>
+
+  <!-- ===================================================================== -->
+  <!-- FLOATING BACKGROUND MUSIC BUTTON (WEB AUDIO SYNTHESIZED PIANO)        -->
+  <!-- ===================================================================== -->
+  <button
+    id="music-toggle-btn"
+    type="button"
+    aria-label="Putar atau Hentikan Musik Latar"
+    title="Musik Latar Romantis"
+    class="fixed bottom-20 right-4 sm:right-6 z-40 w-11 h-11 rounded-full bg-navy text-white shadow-xl border border-gold/40 flex items-center justify-center hover:bg-navy-dark transition-all cursor-pointer"
+  >
+    <svg id="music-icon-on" class="w-5 h-5 text-gold-light hidden animate-spin-slow" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zM9 10l12-3" />
+    </svg>
+    <svg id="music-icon-off" class="w-5 h-5 text-white/80" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z" />
+      <path stroke-linecap="round" stroke-linejoin="round" d="M17 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2" />
+    </svg>
+  </button>
+
+  <!-- ===================================================================== -->
+  <!-- CUSTOM URL & SHARE MODAL                                              -->
+  <!-- ===================================================================== -->
+  <div id="share-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-navy-dark/60 backdrop-blur-xs p-4">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 shadow-2xl border border-navy/10">
+      <div class="flex items-center justify-between mb-4">
+        <h3 class="font-display text-lg font-bold text-navy">Custom URL Pengantin &amp; Tamu</h3>
+        <button id="close-share-modal-btn" type="button" class="text-navy-light hover:text-navy p-1 cursor-pointer">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <p class="font-typewriter text-xs text-navy-light leading-relaxed mb-4">
+        Ubah nama pengantin atau nama tamu undangan di bawah ini untuk menghasilkan link undangan otomatis yang siap dibagikan:
+      </p>
+
+      <div class="space-y-3">
+        <div>
+          <label for="custom-couple-input" class="block text-[11px] font-bold uppercase text-navy mb-1">
+            Nama Panggilan Pengantin
+          </label>
+          <input
+            id="custom-couple-input"
+            type="text"
+            value="Nadin & Rahmat"
+            class="w-full rounded-xl border border-navy/20 bg-ice-alabaster px-3.5 py-2 text-xs font-typewriter text-navy"
+          />
+        </div>
+
+        <div>
+          <label for="custom-guest-input" class="block text-[11px] font-bold uppercase text-navy mb-1">
+            Nama Tamu Undangan (?untuk=...)
+          </label>
+          <input
+            id="custom-guest-input"
+            type="text"
+            placeholder="Contoh: Paguyuban kelas 2 D"
+            class="w-full rounded-xl border border-navy/20 bg-ice-alabaster px-3.5 py-2 text-xs font-typewriter text-navy"
+          />
+        </div>
+
+        <div>
+          <label for="generated-url-output" class="block text-[11px] font-bold uppercase text-navy mb-1">
+            Link Undangan Siap Bagikan
+          </label>
+          <div class="flex items-center gap-2">
+            <input
+              id="generated-url-output"
+              type="text"
+              readonly
+              class="w-full rounded-xl border border-navy/20 bg-ice-soft px-3 py-2 text-[11px] font-typewriter text-navy select-all"
+            />
+            <button
+              id="copy-url-btn"
+              type="button"
+              class="shrink-0 bg-navy hover:bg-navy-dark text-white text-xs font-typewriter font-bold px-4 py-2 rounded-xl cursor-pointer"
+            >
+              Salin
+            </button>
+          </div>
+          <p id="copy-feedback" class="text-[11px] text-emerald-700 font-bold mt-1.5 hidden">
+            Link berhasil disalin ke clipboard!
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast-box" class="fixed top-5 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 transition-opacity duration-300 bg-navy text-white text-xs font-typewriter px-5 py-2.5 rounded-full shadow-lg">
+    Pesan terkirim!
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- INTERACTIVE SCRIPT: URL PARAMS, AUDIO, COUNTDOWN, GIFT & WISHES       -->
+  <!-- ===================================================================== -->
+  <script>
+    (function () {
+      // 1. Toast Notification Helper (Replaces alert())
+      const toastBox = document.getElementById('toast-box');
+      let toastTimeout;
+      function showToast(message) {
+        toastBox.textContent = message;
+        toastBox.classList.remove('opacity-0');
+        toastBox.classList.add('opacity-100');
+        clearTimeout(toastTimeout);
+        toastTimeout = setTimeout(() => {
+          toastBox.classList.remove('opacity-100');
+          toastBox.classList.add('opacity-0');
+        }, 2800);
+      }
+
+      // 2. Parse URL Parameters (?untuk=Nama+Tamu, ?to=Nama+Tamu & ?couple=Nadin+%26+Rahmat)
+      const params = new URLSearchParams(window.location.search);
+      const guestParam = params.get('untuk') || params.get('to') || params.get('tamu');
+      const coupleParam = params.get('couple') || params.get('pengantin');
+
+      const guestDisplayEl = document.getElementById('guest-name-display');
+      const senderNameInput = document.getElementById('sender-name');
+      if (guestParam && guestParam.trim() !== '') {
+        const cleanGuest = guestParam.trim();
+        guestDisplayEl.textContent = cleanGuest;
+        if (senderNameInput) senderNameInput.value = cleanGuest;
+      }
+
+      if (coupleParam && coupleParam.trim() !== '') {
+        document.querySelectorAll('[data-couple-short]').forEach((el) => {
+          el.textContent = coupleParam.trim();
+        });
+        document.title = `The Wedding of ${coupleParam.trim()} — Save the Date`;
+      }
+
+      // 3. Ambient Synthesized Romantic Piano (Web Audio API - Zero External URLs)
+      let audioCtx = null;
+      let isMusicPlaying = false;
+      let melodyTimer = null;
+
+      const musicBtn = document.getElementById('music-toggle-btn');
+      const iconOn = document.getElementById('music-icon-on');
+      const iconOff = document.getElementById('music-icon-off');
+
+      // Gentle romantic arpeggio notes in F Major / D Minor (Hz)
+      const notes = [
+        349.23, 440.00, 523.25, 659.25, 587.33, 523.25, 440.00, 392.00,
+        293.66, 349.23, 440.00, 523.25, 440.00, 392.00, 349.23, 329.63
+      ];
+      let noteIndex = 0;
+
+      function playNextPianoNote() {
+        if (!isMusicPlaying || !audioCtx) return;
+        const now = audioCtx.currentTime;
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(notes[noteIndex % notes.length], now);
+
+        gain.gain.setValueAtTime(0.0001, now);
+        gain.gain.exponentialRampToValueAtTime(0.045, now + 0.08);
+        gain.gain.exponentialRampToValueAtTime(0.0001, now + 1.4);
+
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+
+        osc.start(now);
+        osc.stop(now + 1.45);
+        noteIndex++;
+      }
+
+      function startMusic() {
+        try {
+          if (!audioCtx) {
+            const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+            audioCtx = new AudioContextClass();
+          }
+          if (audioCtx.state === 'suspended') {
+            audioCtx.resume();
+          }
+          if (!isMusicPlaying) {
+            isMusicPlaying = true;
+            iconOn.classList.remove('hidden');
+            iconOff.classList.add('hidden');
+            playNextPianoNote();
+            melodyTimer = setInterval(playNextPianoNote, 720);
+          }
+        } catch (err) {
+          console.warn('Web Audio unavailable:', err);
+        }
+      }
+
+      function stopMusic() {
+        isMusicPlaying = false;
+        clearInterval(melodyTimer);
+        iconOn.classList.add('hidden');
+        iconOff.classList.remove('hidden');
+      }
+
+      musicBtn.addEventListener('click', () => {
+        if (isMusicPlaying) {
+          stopMusic();
+        } else {
+          startMusic();
+        }
+      });
+
+      // 4. Open Cover Overlay Interaction
+      const coverOverlay = document.getElementById('cover-overlay');
+      const openBtn = document.getElementById('open-invitation-btn');
+
+      openBtn.addEventListener('click', () => {
+        coverOverlay.classList.add('opacity-0', 'pointer-events-none', '-translate-y-4');
+        startMusic();
+        setTimeout(() => {
+          coverOverlay.style.display = 'none';
+        }, 700);
+      });
+
+      // 5. Scroll Reveal Observer
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+            }
+          });
+        },
+        { threshold: 0.14 }
+      );
+      document.querySelectorAll('.reveal-item').forEach((el) => observer.observe(el));
+
+      // 6. Live Countdown Timer (Target: Saturday, 12 Dec 2026 09:00:00 WIB / UTC+7)
+      const targetTime = new Date('2026-12-12T09:00:00+07:00').getTime();
+      const elDays = document.getElementById('cd-days');
+      const elHours = document.getElementById('cd-hours');
+      const elMinutes = document.getElementById('cd-minutes');
+      const elSeconds = document.getElementById('cd-seconds');
+
+      function updateCountdown() {
+        const now = Date.now();
+        const diff = Math.max(0, targetTime - now);
+        const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+        const minutes = Math.floor((diff / 1000 / 60) % 60);
+        const seconds = Math.floor((diff / 1000) % 60);
+
+        elDays.textContent = String(days).padStart(2, '0');
+        elHours.textContent = String(hours).padStart(2, '0');
+        elMinutes.textContent = String(minutes).padStart(2, '0');
+        elSeconds.textContent = String(seconds).padStart(2, '0');
+      }
+      updateCountdown();
+      setInterval(updateCountdown, 1000);
+
+      // 7. Add to Calendar (.ics download)
+      document.getElementById('add-calendar-btn').addEventListener('click', () => {
+        const icsContent = [
+          'BEGIN:VCALENDAR',
+          'VERSION:2.0',
+          'PRODID:-//Undangan Digital//Nadin & Rahmat//ID',
+          'BEGIN:VEVENT',
+          'DTSTART:20261212T020000Z',
+          'DTEND:20261212T090000Z',
+          'SUMMARY:The Wedding of Nadin & Rahmat',
+          'DESCRIPTION:Akad & Resepsi Pernikahan Nadin Septi Ramadani & Rahmat Ginting',
+          'LOCATION:Jl. Perintis Kemerdekaan Gg. H. Hasbullah No. 57, Kebun Lada Binjai',
+          'END:VEVENT',
+          'END:VCALENDAR'
+        ].join('\r\n');
+
+        const blob = new Blob([icsContent], { type: 'text/calendar;charset=utf-8' });
+        const link = document.createElement('a');
+        link.href = URL.createObjectURL(blob);
+        link.download = 'Save-The-Date-Nadin-Rahmat.ics';
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+        showToast('Acara berhasil disimpan ke kalender!');
+      });
+
+      // 7b. Copy SeaBank Account Number (901546741452)
+      const copyRekBtn = document.getElementById('copy-rekening-btn');
+      const copyRekLabel = document.getElementById('copy-rek-label');
+      const rekCopiedAlert = document.getElementById('rek-copied-alert');
+
+      function copyTextSafely(textToCopy) {
+        const tempInput = document.createElement('textarea');
+        tempInput.value = textToCopy;
+        tempInput.setAttribute('readonly', '');
+        tempInput.style.position = 'absolute';
+        tempInput.style.left = '-9999px';
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        tempInput.setSelectionRange(0, 99999);
+        let success = false;
+        try {
+          success = document.execCommand('copy');
+        } catch (err) {
+          success = false;
+        }
+        document.body.removeChild(tempInput);
+        return success;
+      }
+
+      if (copyRekBtn) {
+        copyRekBtn.addEventListener('click', () => {
+          const accountNum = copyRekBtn.getAttribute('data-rekening') || '901546741452';
+          copyTextSafely(accountNum);
+          copyRekLabel.textContent = 'Tersalin!';
+          rekCopiedAlert.classList.remove('opacity-0');
+          rekCopiedAlert.classList.add('opacity-100');
+          showToast('Nomor rekening SeaBank (901546741452) berhasil disalin!');
+
+          setTimeout(() => {
+            copyRekLabel.textContent = 'Salin Rekening';
+            rekCopiedAlert.classList.remove('opacity-100');
+            rekCopiedAlert.classList.add('opacity-0');
+          }, 3000);
+        });
+      }
+
+      // 8. Interactive RSVP & Guestbook Wishes (localStorage)
+      const STORAGE_KEY = 'nadin_rahmat_wishes_v1';
+      const defaultWishes = [
+        {
+          name: 'Keluarga Besar Binjai',
+          status: 'Hadir',
+          message: 'Barakallahu lakuma wa baraka alaikuma wa jama’a bainakuma fi khair. Semoga menjadi keluarga sakinah mawaddah warahmah.'
+        },
+        {
+          name: 'Sahabat Nadin',
+          status: 'Hadir',
+          message: 'Selamat menempuh hidup baru Nadin & Rahmat! Lancar sampai hari H ya!'
+        },
+        {
+          name: 'Rekan Kerja Rahmat',
+          status: 'Hadir',
+          message: 'Selamat berbahagia bro Rahmat & Nadin, semoga langgeng hingga kakek nenek.'
+        }
+      ];
+
+      function loadWishes() {
+        try {
+          const saved = localStorage.getItem(STORAGE_KEY);
+          return saved ? JSON.parse(saved) : defaultWishes;
+        } catch (e) {
+          return defaultWishes;
+        }
+      }
+
+      function saveWishes(list) {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(list));
+        } catch (e) {
+          // Ignore storage quota errors
+        }
+      }
+
+      const wishesListEl = document.getElementById('wishes-list');
+      const wishesCountEl = document.getElementById('wishes-count');
+
+      function renderWishes() {
+        const wishes = loadWishes();
+        wishesCountEl.textContent = wishes.length;
+        wishesListEl.innerHTML = '';
+
+        wishes.forEach((item) => {
+          const card = document.createElement('div');
+          card.className = 'bg-ice-soft/90 border border-navy/10 rounded-2xl p-3.5 text-left';
+
+          const header = document.createElement('div');
+          header.className = 'flex items-center justify-between gap-2 mb-1';
+
+          const nameSpan = document.createElement('span');
+          nameSpan.className = 'font-bold text-xs text-navy';
+          nameSpan.textContent = item.name;
+
+          const badge = document.createElement('span');
+          badge.className = item.status === 'Hadir'
+            ? 'text-[10px] font-bold px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800'
+            : 'text-[10px] font-bold px-2 py-0.5 rounded-full bg-amber-100 text-amber-800';
+          badge.textContent = item.status;
+
+          const msgP = document.createElement('p');
+          msgP.className = 'text-[11px] text-navy/85 leading-relaxed';
+          msgP.textContent = item.message;
+
+          header.appendChild(nameSpan);
+          header.appendChild(badge);
+          card.appendChild(header);
+          card.appendChild(msgP);
+          wishesListEl.appendChild(card);
+        });
+      }
+
+      renderWishes();
+
+      document.getElementById('rsvp-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const nameVal = document.getElementById('sender-name').value.trim();
+        const statusVal = document.getElementById('attendance-status').value;
+        const msgVal = document.getElementById('wish-message').value.trim();
+
+        if (!nameVal || !msgVal) return;
+
+        const currentWishes = loadWishes();
+        currentWishes.unshift({ name: nameVal, status: statusVal, message: msgVal });
+        saveWishes(currentWishes);
+        renderWishes();
+
+        document.getElementById('wish-message').value = '';
+        showToast('Terima kasih atas ucapan & doa restunya!');
+      });
+
+      // 9. Custom URL Generator Modal & Inline Box Logic (?untuk=...)
+      const shareModal = document.getElementById('share-modal');
+      const openShareBtn = document.getElementById('open-share-modal-btn');
+      const closeShareBtn = document.getElementById('close-share-modal-btn');
+      const customCoupleInput = document.getElementById('custom-couple-input');
+      const customGuestInput = document.getElementById('custom-guest-input');
+      const generatedUrlOutput = document.getElementById('generated-url-output');
+      const copyUrlBtn = document.getElementById('copy-url-btn');
+      const copyFeedback = document.getElementById('copy-feedback');
+
+      const inlineGuestInput = document.getElementById('inline-guest-input');
+      const inlineUrlOutput = document.getElementById('inline-url-output');
+      const inlineCopyUrlBtn = document.getElementById('inline-copy-url-btn');
+
+      function buildShareUrl(coupleVal, guestVal) {
+        const baseUrl = window.location.origin + window.location.pathname;
+        const urlObj = new URL(baseUrl.startsWith('http') ? baseUrl : 'https://undangan-nikah.id/nadin-rahmat');
+        if (coupleVal && coupleVal !== 'Nadin & Rahmat') {
+          urlObj.searchParams.set('couple', coupleVal);
+        }
+        if (guestVal) {
+          urlObj.searchParams.set('untuk', guestVal);
+        }
+        return urlObj.toString();
+      }
+
+      function updateGeneratedUrl() {
+        const coupleVal = customCoupleInput.value.trim();
+        const guestVal = customGuestInput.value.trim();
+        generatedUrlOutput.value = buildShareUrl(coupleVal, guestVal);
+      }
+
+      function updateInlineUrl() {
+        const guestVal = inlineGuestInput ? inlineGuestInput.value.trim() : '';
+        if (inlineUrlOutput) {
+          inlineUrlOutput.value = buildShareUrl('', guestVal);
+        }
+      }
+
+      if (inlineGuestInput) {
+        updateInlineUrl();
+        inlineGuestInput.addEventListener('input', updateInlineUrl);
+      }
+
+      if (inlineCopyUrlBtn) {
+        inlineCopyUrlBtn.addEventListener('click', () => {
+          copyTextSafely(inlineUrlOutput.value);
+          showToast('Link undangan tamu (?untuk=...) berhasil disalin!');
+        });
+      }
+
+      openShareBtn.addEventListener('click', () => {
+        updateGeneratedUrl();
+        shareModal.classList.remove('hidden');
+        shareModal.classList.add('flex');
+      });
+
+      closeShareBtn.addEventListener('click', () => {
+        shareModal.classList.add('hidden');
+        shareModal.classList.remove('flex');
+      });
+
+      customCoupleInput.addEventListener('input', updateGeneratedUrl);
+      customGuestInput.addEventListener('input', updateGeneratedUrl);
+
+      copyUrlBtn.addEventListener('click', () => {
+        copyTextSafely(generatedUrlOutput.value);
+        copyFeedback.classList.remove('hidden');
+        showToast('URL undangan berhasil disalin!');
+        setTimeout(() => copyFeedback.classList.add('hidden'), 2500);
+      });
+    })();
+  </script>
+</body>
+</html>
